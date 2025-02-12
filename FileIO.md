@@ -165,6 +165,7 @@
 + [Scalar.jl](https://github.com/sabjohnso/Scalar.jl) :: Scalar Types.
 + [Sexpr.jl](https://github.com/vshesh/Sexpr.jl) :: A program to port clojure-like [s-expression](https://en.wikipedia.org/wiki/S-expression) syntax to and from Julia.
 + [ShortStrings.jl](https://github.com/xiaodaigh/ShortStrings.jl) :: A fast and efficient string format implementation for storing strings of size less than 15 bytes.
++ [Similitude.jl](https://github.com/chakravala/Similitude.jl) :: Dimensions and Quantities for [UnitSystems.jl](https://github.com/chakravala/UnitSystems.jl).
 + [SimpleStructs.jl](https://github.com/pluskid/SimpleStructs.jl) :: Easy to use struct definition with defaults and value constraints, as well as auto-defined user-friendly constructors.
 + [StringDistances.jl](https://github.com/matthieugomez/StringDistances.jl) :: String Distances in Julia.
 + [StringLiterals.jl](https://github.com/JuliaString/StringLiterals.jl) :: Implement improved string literals with Swift-style syntax for interpolation, hex, & unicode characters, plus C & Python style formatting and Unicode, HTML, LaTeX, and Emoji entities. 
@@ -172,6 +173,7 @@
 + [TexExtensions.jl](https://github.com/Keno/TexExtensions.jl) :: Tex Pretty printing of Julia Base types.
 + [TypeSortedCollections.jl](https://github.com/tkoolen/TypeSortedCollections.jl) :: It provides the TypeSortedCollection type, which can be used to store type-heterogeneous data in a way that allows operations on the data to be performed in a type-stable manner.
 + [Units.jl](https://github.com/timholy/Units.jl) :: Infrastructure for handling physical units for the Julia programming language.
++ [UnitSystems.jl](https://github.com/chakravala/UnitSystems.jl) :: Physical unit systems (Metric, English, Natural, Planck, etc...).
 + [Unitful.jl](https://github.com/ajkeller34/Unitful.jl) :: A Julia package for physical units.
 + [VersionParsing.jl](https://github.com/stevengj/VersionParsing.jl) :: flexible VersionNumber parsing in Julia.
 + [WeakRefStrings.jl](https://github.com/quinnj/WeakRefStrings.jl) :: a minimal String type for Julia that allows for efficient string representation and transfer.
