@@ -54,6 +54,7 @@
 + [MCInsurance.jl](https://github.com/mkriele/MCInsurance.jl) :: This Julia package provides multi-period Monte Carlo simulations for life insurance.
 + [OpenFiscaCore.jl](https://github.com/openfisca/OpenFiscaCore.jl) :: A port of OpenFisca-Core to Julia. This is the core module of OpenFisca, without GUI or country-specific code & data.
 + [OpenFiscaFrance.jl](https://github.com/openfisca/OpenFiscaFrance.jl) :: A port of OpenFisca-France to Julia, containing the formulas and parameters of the french tax-benefit system.
++ [Planar.jl](https://github.com/BubbleParticles/Planar.jl) :: Advanced trading bot framework built around CCXT (100+ crypto exchanges) with Zarr-backed OHLCV persistence, contiguity-checked data feeds, margin/leverage, and a functional loop backtester with by-simulation and unified sim/paper/live execution.
 + [Quandl.jl](https://github.com/milktrader/Quandl.jl) :: Julia api to Quandl open source financial, economic and social datasets.
 + [RobHood.jl](https://github.com/cndesantana/RobHood.jl) :: Open platform to investigate markets.
 + [SDE.jl](https://github.com/mschauer/SDE.jl) :: Simulation and inference for Ito processes and diffusions.
