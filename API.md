@@ -24,6 +24,7 @@
 ----
 
 # API
++ [Autotouch.jl](https://github.com/Autotouch-AI/Autotouch.jl) :: Official Julia 1.10+ SDK for the [Autotouch AI](https://www.autotouch.ai) B2B sales engagement REST API (leads, companies, and auth).
 + [Hydna.jl](https://github.com/jfd/Hydna.jl) :: Hydna Julia Client Library implements support for the Hydna Push API.
 + [Joseki.jl](https://github.com/amellnik/Joseki.jl) :: Suggested opening moves for building APIs in Julia. http://joseki.gotfork.net
 + [MapLight.jl](https://github.com/WestleyArgentum/MapLight.jl) :: A Julia package for using the [MapLight API](http://maplight.org/apis/bill-positions), which has interesting legislative data about how much money has been spent on lobbying for or against a particular bill in the USA.
